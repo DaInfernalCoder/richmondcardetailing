@@ -1,27 +1,50 @@
 # Richmond Mobile Car Detailing
+> Appointment-based mobile car detailing in Richmond, Texas: interior and exterior detailing, mobile car wash and headlight restoration, at flat rates.
 
-> Appointment-based mobile car detailing in Richmond, Texas.
-
-## Primary pages
-- [Homepage](https://richmondcardetailing.shop/): Business, service, pricing, process, and contact information.
-- [Services](https://richmondcardetailing.shop/#services): Interior, exterior, and complete vehicle detailing options.
-- [Local service information](https://richmondcardetailing.shop/#local-detailing): How mobile detailing works in Richmond.
-
-## Verified business facts
+## Business facts
 - Business name: Richmond Mobile Car Detailing
-- Primary service area: Richmond, Texas
+- Address: 17814 Netherby Ln, Richmond, TX 77407
 - Telephone: +1 832-924-3725
-- Service: Appointment-based mobile car detailing
+- Service area: Richmond, TX (Downtown Richmond, Harvest Green) and Rosenberg, TX
+- Prices: Basic Detail $200 (interior), Premium Detail $250 (interior, steam and extraction), Exterior Wash add-on $50
 - Booking: https://richmondcardetailing.shop/scheduling
-- Google review profile: https://g.page/r/CcbW2mDk_W5rEBM/review
+- Google profile and reviews: https://www.google.com/maps?cid=7741403966815786694
 
-<!-- SEO-NEXT:START -->
-## Expanded pages
-- [Services](https://richmondcardetailing.shop/services/)
-- [Interior Car Detailing](https://richmondcardetailing.shop/services/interior-car-detailing/)
-- [Exterior Car Detailing](https://richmondcardetailing.shop/services/exterior-car-detailing/)
-- [Mobile Car Wash](https://richmondcardetailing.shop/services/mobile-car-wash/)
-- [Headlight Restoration & Polishing](https://richmondcardetailing.shop/services/headlight-restoration/)
-- [About](https://richmondcardetailing.shop/about/)
-- [Contact](https://richmondcardetailing.shop/contact/)
-<!-- SEO-NEXT:END -->
+## Core pages
+- [Home](https://richmondcardetailing.shop/)
+- [Services](https://richmondcardetailing.shop/services/): all services and flat rates
+- [Locations](https://richmondcardetailing.shop/locations/): where we work
+- [FAQ](https://richmondcardetailing.shop/faq/)
+- [Reviews](https://richmondcardetailing.shop/reviews/)
+- [Gallery](https://richmondcardetailing.shop/gallery/)
+- [About](https://richmondcardetailing.shop/about/) and [Contact](https://richmondcardetailing.shop/contact/)
+
+## Services
+- [Interior Car Detailing](https://richmondcardetailing.shop/services/interior-car-detailing/): Basic Detail $200 and Premium Detail $250 for Richmond cabins
+- [Exterior Car Detailing](https://richmondcardetailing.shop/services/exterior-car-detailing/): Hand wash, rims, tires, jambs and spot-free dry from $50
+- [Mobile Car Wash](https://richmondcardetailing.shop/services/mobile-car-wash/): Hand wash where your car is parked, no trip required
+- [Headlight Restoration](https://richmondcardetailing.shop/services/headlight-restoration/): Outer-lens polishing for yellowed or hazy headlights
+
+## Locations
+- [Downtown Richmond](https://richmondcardetailing.shop/locations/downtown-richmond-tx/): Downtown Richmond: detailing in the historic courthouse district
+- [Harvest Green](https://richmondcardetailing.shop/locations/harvest-green-richmond-tx/): Harvest Green: detailing for a newer Richmond master-planned community
+- [Rosenberg](https://richmondcardetailing.shop/locations/rosenberg-tx/): Rosenberg, TX: detailing next door to Richmond
+
+## Services by area
+- [Interior Car Detailing in Downtown Richmond](https://richmondcardetailing.shop/locations/downtown-richmond-tx/interior-car-detailing-downtown/)
+- [Exterior Car Detailing in Downtown Richmond](https://richmondcardetailing.shop/locations/downtown-richmond-tx/exterior-car-detailing-downtown/)
+- [Mobile Car Wash in Downtown Richmond](https://richmondcardetailing.shop/locations/downtown-richmond-tx/mobile-car-wash-downtown/)
+- [Headlight Restoration in Downtown Richmond](https://richmondcardetailing.shop/locations/downtown-richmond-tx/headlight-restoration-downtown/)
+- [Interior Car Detailing in Harvest Green](https://richmondcardetailing.shop/locations/harvest-green-richmond-tx/interior-car-detailing-harvest-green/)
+- [Exterior Car Detailing in Harvest Green](https://richmondcardetailing.shop/locations/harvest-green-richmond-tx/exterior-car-detailing-harvest-green/)
+- [Mobile Car Wash in Harvest Green](https://richmondcardetailing.shop/locations/harvest-green-richmond-tx/mobile-car-wash-harvest-green/)
+- [Headlight Restoration in Harvest Green](https://richmondcardetailing.shop/locations/harvest-green-richmond-tx/headlight-restoration-harvest-green/)
+- [Interior Car Detailing in Rosenberg](https://richmondcardetailing.shop/locations/rosenberg-tx/interior-car-detailing-rosenberg/)
+- [Exterior Car Detailing in Rosenberg](https://richmondcardetailing.shop/locations/rosenberg-tx/exterior-car-detailing-rosenberg/)
+- [Mobile Car Wash in Rosenberg](https://richmondcardetailing.shop/locations/rosenberg-tx/mobile-car-wash-rosenberg/)
+- [Headlight Restoration in Rosenberg](https://richmondcardetailing.shop/locations/rosenberg-tx/headlight-restoration-rosenberg/)
+
+## Guides
+- [How humidity grows mildew in Richmond cars](https://richmondcardetailing.shop/blog/how-humidity-grows-mildew-in-richmond-cars/): Why Richmond's humid weather causes musty smells and mildew in cars, how to dry a damp cabin and when steam and extraction are the right fix. Read the guide.
+- [What to do before a detailer arrives](https://richmondcardetailing.shop/blog/what-to-do-before-a-detailer-arrives/): Prepare your car for a mobile detailer in Richmond, TX. Clear items, plan access and parking, share concerns and get a faster, better visit. Read the checklist.
+- [Wheels, tires and brake dust: what to know](https://richmondcardetailing.shop/blog/wheels-tires-and-brake-dust-what-to-know/): Brake dust etches wheels if left. Learn what safe wheel cleaning looks like, why harsh cleaners backfire and how to keep tires looking right in Richmond, TX.
