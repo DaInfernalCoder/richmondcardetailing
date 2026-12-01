@@ -62,7 +62,7 @@ h1 em { color: transparent; font-style: normal; -webkit-text-stroke: 2px #89a6ff
 .hero-lede { font-size: clamp(1.05rem, 1.4vw, 1.3rem); line-height: 1.55; max-width: 600px; color: #d2dee6; }
 .action-pair { display: flex; gap: 12px; margin-top: 28px; }
 .hero-note { color: #93a9b8; font-size: .75rem; margin: 18px 0 0; }
-.hero-visual { position: relative; min-height: 680px; background: linear-gradient(90deg, rgba(7,26,44,.46), rgba(7,26,44,.03) 35%), url('/assets/hero-blue-water.jpg') 47% center/cover no-repeat; overflow: hidden; }
+.hero-visual { position: relative; min-height: 680px; background: linear-gradient(90deg, rgba(7,26,44,.46), rgba(7,26,44,.03) 35%), url('/assets/hero-blue-water-opt.webp') 47% center/cover no-repeat; overflow: hidden; }
 .hero-visual::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,26,44,.18), transparent 34%, rgba(7,26,44,.36)); }
 .inspection-line { position: absolute; z-index: 2; top: -10%; bottom: -10%; left: -18%; width: 10px; background: linear-gradient(90deg, transparent, #d7f8ff, var(--cobalt-light), transparent); box-shadow: 0 0 40px 18px rgba(102,177,255,.33); transform: rotate(14deg); animation: inspect 7s cubic-bezier(.55,.02,.35,1) infinite; }
 @keyframes inspect { 0%, 18% { left: -18%; opacity: 0; } 28% { opacity: 1; } 68% { opacity: 1; } 82%,100% { left: 112%; opacity: 0; } }
